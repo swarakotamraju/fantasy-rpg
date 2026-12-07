@@ -1,0 +1,6 @@
+{
+  "name": "Chronicles of Physionia",
+  "description": "An illustrated high-fantasy choose-your-own-adventure across the kingdom of Physionia, where choices and split-second instincts shape your destiny and hidden personality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
