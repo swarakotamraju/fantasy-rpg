@@ -29,7 +29,7 @@ export const STORY_SCENES: Record<string, SceneDefinition> = {
     title: 'The Royal Hunting Party',
     illustration: {
       type: 'image',
-      src: '/src/assets/images/scene_hunting_ambush_1796629640749.jpg',
+      src: `${import.meta.env.BASE_URL}src/assets/images/scene_hunting_ambush_1796629640749.jpg`,
       alt: 'Royal riders moving along a sunlit pine forest trail in Physionia',
       caption: 'The border pines of Physionia beneath early morning mist.',
     },
@@ -85,7 +85,7 @@ export const STORY_SCENES: Record<string, SceneDefinition> = {
     title: 'Ambush on the Trail',
     illustration: {
       type: 'image',
-      src: '/src/assets/images/scene_hunting_ambush_1796629640749.jpg',
+      src: `${import.meta.env.BASE_URL}src/assets/images/scene_hunting_ambush_1796629640749.jpg`,
       alt: 'Riders caught in an ambush along a misty forest road',
       caption: 'Arrows fly from their own royal escort.',
     },
@@ -331,7 +331,7 @@ export const STORY_SCENES: Record<string, SceneDefinition> = {
     title: 'Three Voices in the Mist',
     illustration: {
       type: 'image',
-      src: '/src/assets/images/scene_mountain_caves_1796629640716.jpg',
+      src: `${import.meta.env.BASE_URL}src/assets/images/scene_mountain_caves_1796629640716.jpg`,
       alt: 'Lantern-lit stone ledges descending into misty mountain caverns',
       caption: 'The cold stone thresholds beneath Physionia’s eastern peaks.',
     },
@@ -386,7 +386,7 @@ export const STORY_SCENES: Record<string, SceneDefinition> = {
     title: 'Fracture in the Dark',
     illustration: {
       type: 'image',
-      src: '/src/assets/images/scene_mountain_caves_1796629640716.jpg',
+      src: `${import.meta.env.BASE_URL}src/assets/images/scene_mountain_caves_1796629640716.jpg`,
       alt: 'Collapsing cavern ledge above a misty abyss',
       caption: 'Stone shears beneath their boots over the chasm.',
     },
@@ -533,7 +533,7 @@ export const STORY_SCENES: Record<string, SceneDefinition> = {
     title: 'The Ghost at the Dais',
     illustration: {
       type: 'image',
-      src: '/src/assets/images/scene_throne_sanctum_1796629641150.jpg',
+      src: `${import.meta.env.BASE_URL}src/assets/images/scene_throne_sanctum_1796629641150.jpg`,
       alt: 'Battle inside the stained-glass stone throne hall of Physionia',
       caption: 'Beneath shattered banners, the truth of the ambush stands revealed.',
     },
@@ -592,7 +592,7 @@ export const STORY_SCENES: Record<string, SceneDefinition> = {
     title: 'Breach in the Line',
     illustration: {
       type: 'image',
-      src: '/src/assets/images/scene_throne_sanctum_1796629641150.jpg',
+      src: `${import.meta.env.BASE_URL}src/assets/images/scene_throne_sanctum_1796629641150.jpg`,
       alt: 'Turncoat guards surging through the throne room skirmish',
       caption: 'A sudden breach threatens to overwhelm the loyalists.',
     },
