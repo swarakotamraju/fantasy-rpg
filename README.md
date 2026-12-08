@@ -12,15 +12,17 @@ An illustrated high-fantasy choose-your-own-adventure set in the fractured kingd
 ## Getting Started
 
 ```bash
-npm install
-npm run dev
+bun install
+bun run dev
 ```
+
+*(If using npm instead of Bun, run `npm install --legacy-peer-deps && npm run dev`.)*
 
 The development server runs at `http://localhost:3000`.
 
 ## Scripts
 
-- `npm run dev` — Start the Vite development server on port 3000
-- `npm run build` — Build the production bundle into `dist/`
-- `npm run lint` — Type-check the project with `tsc --noEmit`
-- `npm run preview` — Preview the production build locally
+- `bun run dev` — Start the Vite development server on port 3000
+- `bun run build` — Build the production bundle into `dist/`
+- `bun run lint` — Type-check the project with `tsc --noEmit`
+- `bun run preview` — Preview the production build locally
